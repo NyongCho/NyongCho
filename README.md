@@ -8,11 +8,11 @@
 
 ### Selected projects
 
-| Project | What I built |
+| Project | Description |
 | :--- | :--- |
-| **[Jarvis](https://github.com/toss-delta-final/jarvis-ai)** | A shopping agent that checks product options before updating the cart.<br>**Grand Prize** · 2026 Hankyung × Toss Bank LLM program |
-| **[MDM](https://github.com/hk-llm-middle-project/MDM)** | A [dashboard](https://github.com/hk-llm-middle-project/MDM/tree/master/evaluation/dashboard) to compare five ways to split accident liability guidelines for search. |
-| **[Smart Parking](https://github.com/NyongCho/Simple-Parking-System)** | An LED map that guides drivers to open spots using two Arduinos and Python. |
+| **[Jarvis](https://github.com/toss-delta-final/jarvis-ai)** | An AI shopping agent for conversational product discovery, personalized recommendations and cart management.<br>🏆 **Grand Prize** · 2026 Hankyung × Toss Bank LLM Program |
+| **[MDM](https://github.com/hk-llm-middle-project/MDM)** | A RAG-based service that estimates liability in traffic accidents and cites relevant insurance guidelines. |
+| **[Smart Parking](https://github.com/NyongCho/Simple-Parking-System)** | An Arduino-based parking guidance system that detects vacant spaces and displays routes in real time. |
 
 <details>
 <summary>Apps, tools and open source</summary>
